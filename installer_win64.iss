@@ -19,7 +19,7 @@ WizardStyle=modern
 Name: "spanish"; MessagesFile: "compiler:Languages\Spanish.isl"
 
 [Files]
-Source: "build\API_2500X_LilacPro_v3_artefacts\Release\VST3\API 2500-X Lilac Pro v3.vst3\*"; DestDir: "{app}\API 2500-X Lilac Pro v3.vst3"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "build\*_artefacts\Release\VST3\*.vst3\*"; DestDir: "{app}\API 2500-X Lilac Pro v3.vst3"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Messages]
 FinishedLabel=La instalacion de API 2500-X Lilac Pro v3 VST3 ha finalizado.%n%nAbre tu DAW y actualiza la lista de plugins VST3 para empezar a usarlo.
