@@ -17,7 +17,7 @@ jobs:
         run: cmake -B build -A x64
 
       - name: Build VST3 Release
-        run: cmake --build build --config Release --target API_2500X_LilacPro_v3_VST3
+        run: cmake --build build --config Release
 
       - name: Install Inno Setup & Build .EXE Installer
         run: |
