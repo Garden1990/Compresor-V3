@@ -1,0 +1,13 @@
+====================================================================
+API 2500-X LILAC PRO v3.1 - KIT DE COMPILACION VST3 (WINDOWS x64)
+====================================================================
+
+1. COMPILACION EN GITHUB ACTIONS (SIN INNO SETUP):
+   - Sube CMakeLists.txt, Source/ y .github/workflows/build.yml a la raiz de tu repo.
+   - Al terminar el workflow, descarga el artefacto "API_2500X_LilacPro_v3_VST3_Win64".
+   - Descomprime y copia la carpeta "API 2500-X Lilac Pro v3.vst3" en:
+     C:\Program Files\Common Files\VST3\
+
+2. COMPILACION LOCAL EN WINDOWS:
+   - Ejecuta COMPILAR_VST3_WINDOWS.bat (requiere Visual Studio 2022 + CMake + Git).
+   - Se compilara y copiara automaticamente a C:\Program Files\Common Files\VST3\.
