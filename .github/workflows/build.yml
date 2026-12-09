@@ -17,7 +17,9 @@ jobs:
         run: cmake -B build -A x64
 
       - name: Build VST3 Release
-        run: cmake --build build --config Release
+    run: |
+      cmake --build build --config Release --target ALL_BUILD
+      Get-ChildItem -Path build -Recurse -Filter "*.vst3"
 
       - name: Install Inno Setup & Build .EXE Installer
         run: |
